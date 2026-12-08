@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and identify the Git commit used in your analysis."
+title: "Weighted bundle adjustment for GNSS-assisted UAV photogrammetry"
+type: software
+authors:
+  - family-names: Vanek
+    given-names: Bálint
+repository-code: "https://github.com/vbnhu/IJPRS_supplement"
+license: MIT
